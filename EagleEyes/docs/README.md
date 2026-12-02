@@ -35,7 +35,8 @@ Tracking our progress, sprints, and team coordination.
 
 Essential reading for developers and evaluators.
 
-[Initial Setup Guide](./04-Guides/INITIAL_SETUP.md): Step-by-step instructions to clone, configure, and run the project locally.
+[Initial Setup Guide](./04-Guides/INITIAL_SETUP.md): Step-by-step instructions to clone, configure, and run the project locally.\
+[Maintenance Manual](./04-Guides/MAINTENANCE.md): Deploying, configuration and secrets, ParkZen, routine admin tasks, troubleshooting, and upgrades.
 
 ## 🛠️ **Quick Access for Graders**
 
